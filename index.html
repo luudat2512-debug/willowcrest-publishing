@@ -1,107 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Willowcrest Publishing</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#f8f6ef;color:#203c34;font-family:Georgia,serif}
-header{padding:25px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;background:#fffdf8;border-bottom:1px solid #ddd}
-.logo{font-size:25px;font-weight:bold;letter-spacing:2px}
-nav a{display:inline-block;margin:10px;color:#203c34;text-decoration:none}
-.hero{padding:100px 8%;background:#183d33;color:#f5e9cb}
-.hero h1{font-size:clamp(42px,6vw,76px);max-width:850px;margin:20px 0;font-weight:normal}
-.hero p{font-size:20px;max-width:650px;line-height:1.7}
-.button{display:inline-block;padding:15px 25px;background:#d6bd87;color:#183d33;text-decoration:none;margin-top:15px}
-section{padding:60px 8%}
-h2{font-size:36px;font-weight:normal}
-.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
-.book{background:white;border:1px solid #ddd8ca;padding:20px}
-.cover{aspect-ratio:2/3;background:#203c34;color:#e8d7ac;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:25px;font-size:25px}
-.cover small{font-size:14px;margin-top:25px}
-.book p{line-height:1.6}
-footer{background:#183d33;color:white;padding:40px 8%;text-align:center}
-</style>
-</head>
-<body>
-<header>
-<div class="logo">WILLOWCREST</div>
-<nav>
-<a href="#">Home</a>
-<a href="#books">Books</a>
-<a href="#authors">Authors</a>
-<a href="#about">About Us</a>
-</nav>
-</header>
-
-<div class="hero">
-<small>WILLOWCREST PUBLISHING</small>
-<h1>Discover your next unforgettable story.</h1>
-<p>Step into worlds of mystery, romance, suspense, and imagination. Discover stories that stay with you long after the final page.</p>
-<a class="button" href="#books">Explore Our Books</a>
-</div>
-
-<section id="books">
-<h2>Discover Our Books</h2>
-<div class="books">
-
-<article class="book">
-<div class="cover">Murder at the Village Quilt Shop<small>CLARA MEADOW</small></div>
-<h3>Murder at the Village Quilt Shop</h3>
-<p>A Quilting Cozy Mystery</p>
-<p>Every quilt tells a story. Some hide a deadly secret.</p>
-</article>
-
-<article class="book">
-<div class="cover">The Silent Witness<small>VICTORIA BLAKE</small></div>
-<h3>The Silent Witness</h3>
-<p>Crime Thriller</p>
-<p>The truth has a witness. Silence has a price.</p>
-</article>
-
-<article class="book">
-<div class="cover">The Perfect Neighbor<small>VICTORIA BLAKE</small></div>
-<h3>The Perfect Neighbor</h3>
-<p>Psychological Thriller</p>
-<p>Every neighborhood has secrets.</p>
-</article>
-
-<article class="book">
-<div class="cover">The Secrets We Keep<small>AMELIA HARTWOOD</small></div>
-<h3>The Secrets We Keep</h3>
-<p>Romantic Suspense</p>
-<p>A lost sister. A second chance.</p>
-</article>
-
-<article class="book">
-<div class="cover">The Forgotten Lighthouse<small>ELEANOR WHITMORE</small></div>
-<h3>The Forgotten Lighthouse</h3>
-<p>Historical Mystery</p>
-<p>Eight decades of secrets. A truth waiting to be found.</p>
-</article>
-
-</div>
-</section>
-
-<section id="authors">
-<h2>Our Authors</h2>
-<p>Clara Meadow — Cozy Mystery</p>
-<p>Victoria Blake — Mystery & Thriller</p>
-<p>Amelia Hartwood — Romantic Suspense</p>
-<p>Eleanor Whitmore — Historical Mystery</p>
-<p>Isabella Ravenswood — Fantasy</p>
-</section>
-
-<section id="about">
-<h2>About Willowcrest Publishing</h2>
-<p>Discover our collection of captivating fiction, memorable characters, and unforgettable stories across a variety of genres.</p>
-</section>
-
-<footer>
-<h2>Willowcrest Publishing</h2>
-<p>Stories worth discovering.</p>
-<p>© 2026 Willowcrest Publishing.</p>
-</footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Willowcrest Publishing | Discover Your Next Story</title><meta name="description" content="Explore mysteries, romantic suspense, historical fiction and fantasy from Willowcrest Publishing."><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8f5ed;color:#193b32;font:17px Georgia,serif}header,section,footer{padding:35px 7%}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;background:#fffdf7}a{color:inherit}nav a{margin-right:18px;text-decoration:none}.logo{font-size:26px;letter-spacing:3px;font-weight:bold}.logo small{display:block;font:11px Arial;letter-spacing:5px}.hero{background:#193b32;color:#f8f0d9;display:grid;grid-template-columns:1.4fr 1fr;gap:50px;align-items:center;padding-block:80px}h1{font-size:clamp(38px,5vw,76px);font-weight:normal;line-height:1.08;margin:20px 0}h2{font-size:36px;font-weight:normal}p{line-height:1.65}.eyebrow{font:12px Arial;letter-spacing:3px;text-transform:uppercase}.btn,button{display:inline-block;padding:12px 20px;background:#d8c18a;color:#193b32;border:1px solid #d8c18a;text-decoration:none;cursor:pointer;font:15px Arial}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filters button{background:transparent;border-color:#a8b1a6}.filters button.active{background:#193b32;color:white}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}.book{background:#fffdf8;padding:18px;border:1px solid #ded8c9}.cover{aspect-ratio:2/3;background:linear-gradient(145deg,#315b4b,#102821);color:#e9d5a3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;position:relative;overflow:hidden;border:6px double #b9a575}.cover strong{font-size:clamp(23px,3vw,36px);font-weight:normal}.cover small{margin-top:25px;letter-spacing:2px}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.book h3{font-size:21px;margin-bottom:8px}.book p{font-size:15px}.muted{color:#65756b;font:13px Arial}.hero .cover{max-width:290px;width:100%;margin:auto;box-shadow:15px 20px 30px #0005}.authors{background:#eaece2}footer{background:#193b32;color:#eee4cc;text-align:center}@media(max-width:700px){.hero{grid-template-columns:1fr;padding-block:40px}nav a{display:inline-block;margin-bottom:8px}.grid{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.book{padding:10px}}</style></head><body><header><div class="logo">WILLOWCREST<small>PUBLISHING</small></div><nav><a href="#home">Home</a><a href="#books">Books</a><a href="#authors">Authors</a><a href="#about">About</a></nav></header><main><section class="hero" id="home"><div><div class="eyebrow">Stories worth discovering</div><h1>Your next favorite story awaits.</h1><p>Discover intriguing mysteries, unforgettable characters, and extraordinary worlds.</p><a class="btn" href="#books">Explore our books</a></div><div id="featured"></div></section><section id="books"><div class="eyebrow">The Willowcrest collection</div><h2>Find your next read</h2><div class="filters" id="filters"></div><div class="grid" id="catalog"></div></section><section class="authors" id="authors"><h2>Explore our authors</h2><div class="grid" id="authorlist"></div></section><section id="about"><h2>About Willowcrest</h2><p>A home for stories of mystery, suspense, romance, and imagination. Explore our collection and discover a new world between the pages.</p></section></main><footer>Willowcrest Publishing · Discover your next story.</footer><script>
+const books=[
+['Murder at the Village Quilt Shop','Clara Meadow','Cozy Mystery','The Maple Stitch Mysteries','quilt.jpg',''],
+['Murder at the Seaside Inn','Clara Meadow','Cozy Mystery','The Blue Harbor Inn Mysteries','seaside.jpg',''],
+['The Antique Shop Murder','Clara Meadow','Cozy Mystery','The Rosewood Antiques Mysteries','antique.jpg',''],
+['The Perfect Neighbor','Victoria Blake','Thriller','Standalone','neighbor.jpg',''],
+['The Silent Witness','Victoria Blake','Thriller','The Blackwater Files','witness.jpg',''],
+['The House at Ravenwood Lake','Victoria Blake','Thriller','The Ravenwood Secrets','ravenwood.jpg',''],
+['The Secrets We Keep','Amelia Hartwood','Romantic Suspense','The Hidden Hearts Collection','secrets.jpg',''],
+['The Forgotten Lighthouse','Eleanor Whitmore','Historical Mystery','The Coastal Secrets Collection','lighthouse.jpg',''],
+['The Crown of Forbidden Roses','Isabella Ravenswood','Fantasy','Romantasy','roses.jpg','']];
+function cover(b){const d=document.createElement('div');d.className='cover';const t=document.createElement('strong');t.textContent=b[0];const s=document.createElement('small');s.textContent=b[1];d.append(t,s);const img=new Image();img.alt=b[0];img.onload=()=>d.append(img);img.src=b[4];return d}document.querySelector('#featured').append(cover(books[0]));const catalog=document.querySelector('#catalog');function render(g){catalog.replaceChildren();books.filter(b=>g==='All Books'||b[2]===g).forEach(b=>{const d=document.createElement('article');d.className='book';d.append(cover(b));const h=document.createElement('h3');h.textContent=b[0];const p=document.createElement('p');p.textContent=b[1]+' · '+b[2];const s=document.createElement('p');s.textContent=b[3];d.append(h,p,s);if(b[5]){const a=document.createElement('a');a.className='btn';a.href=b[5];a.textContent='View on Amazon';d.append(a)}else{const n=document.createElement('span');n.className='muted';n.textContent='Availability to be confirmed';d.append(n)}catalog.append(d)})}const filters=document.querySelector('#filters');['All Books',...new Set(books.map(b=>b[2]))].forEach((g,i)=>{const b=document.createElement('button');b.textContent=g;b.classList.toggle('active',!i);b.onclick=()=>{filters.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));render(g)};filters.append(b)});render('All Books');[...new Set(books.map(b=>b[1]))].forEach(a=>{const d=document.createElement('div');d.className='book';const h=document.createElement('h3');h.textContent=a;const p=document.createElement('p');p.textContent=[...new Set(books.filter(b=>b[1]===a).map(b=>b[2]))].join(', ');d.append(h,p);document.querySelector('#authorlist').append(d)});
+</script></body></html>
